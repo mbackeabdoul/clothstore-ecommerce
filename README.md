@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ClothStore — Boutique e-commerce (Next.js)
 
-## Getting Started
+Application e-commerce de vente de vêtements développée avec **Next.js 15** lors de mon stage chez **Volkeno (Dakar)**, couvrant le parcours complet du catalogue jusqu'au paiement et à l'administration.
 
-First, run the development server:
+## Fonctionnalités
+
+- **Catalogue & fiches produits** : accueil, nouveautés (`app/new`), liste produits (`app/products`) et détails (`app/details`).
+- **Parcours d'achat complet** : favoris (`app/favoris`), panier (`app/cart`, `app/shopping-bag`) et passage de commande (`app/checkout`).
+- **Authentification & espace admin** : routes protégées (`app/(auth)`), décodage JWT (`jwt-decode`) et tableau de bord d'administration (`app/admin`).
+
+## Stack technique
+
+- **Framework** : Next.js 15 (App Router), React 19
+- **Styles & UI** : Styled Components, Lucide React, React Icons, React Hot Toast
+- **Requêtes** : Axios, `jwt-decode`
+
+## Installation locale
 
 ```bash
+git clone https://github.com/mbackeabdoul/stage1.git
+cd stage1
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Application accessible sur `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev     # Serveur Next.js avec Turbopack
+npm run build   # Build de production
+npm run start   # Serveur de production
+npm run lint    # Vérification ESLint
+```
 
-## Learn More
+## Auteur
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Abdoul Khoudoss Mbacké** — [Portfolio](https://abdoulkhoudoss.netlify.app) · [LinkedIn](https://www.linkedin.com/in/abdou-khoudoss-mbacke-bb7746185/)
