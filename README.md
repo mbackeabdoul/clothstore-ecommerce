@@ -17,8 +17,8 @@ Application e-commerce de vente de vêtements développée avec **Next.js 15** l
 ## Installation locale
 
 ```bash
-git clone https://github.com/mbackeabdoul/stage1.git
-cd stage1
+git clone https://github.com/mbackeabdoul/clothstore-ecommerce.git
+cd clothstore-ecommerce
 npm install
 npm run dev
 ```
